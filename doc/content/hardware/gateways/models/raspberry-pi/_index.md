@@ -15,7 +15,7 @@ This guide can help you build your own LoRaWAN gateway using a Raspberry Pi and 
 
 For building this gateway you will need the following hardware elements:
 
-1. [iC880A-SPI concentrator board](https://shop.imst.de/wireless-modules/lora-products/8/ic880a-spi-lorawan-concentrator-868-mhz)
+1. [iC880A-SPI concentrator board](https://wireless-solutions.de/products/lora-ic880a.html)
 2. 3.5dBi - 7.5dBi antenna
 3. [iC880A pigtail for antenna](https://shop.imst.de/wireless-modules/accessories/20/u.fl-to-sma-pigtail-cable-for-ic880a-spi)
 4. Raspberry Pi Model 2 or newer

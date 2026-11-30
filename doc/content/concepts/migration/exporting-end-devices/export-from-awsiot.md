@@ -18,7 +18,7 @@ This section contains instructions on how to configure migration tool and use it
 
 - You need to setup the Shared AWS Configuration (~/.aws/config) file to able to connect to AWS. To setup this configuration file please check out the [AWS SDK documentation](https://docs.aws.amazon.com/sdk-for-go/v2/developer-guide/configure-gosdk.html)
 
-{{< note "AWS IoT does not provide a way to export session information. Therefore OTAA devices needs to rejoin after the import. For ABP devices is not possible to import the session counters (**FCntUp** and **FCntDown**). For more details please check the [AWS IoT API documentation](https://docs.aws.amazon.com/iot-wireless/2020-11-22/apireference/API_GetWirelessDevice.html)" />}}
+{{< note "AWS IoT does not provide a way to export session information. Therefore OTAA devices needs to rejoin after the import. For ABP devices is not possible to import the session counters (**FCntUp** and **FCntDown**). For more details please check the [AWS IoT API documentation](https://docs.aws.amazon.com/iot-wireless/latest/apireference/API_GetWirelessDevice.html)" />}}
 
 ### Configuration
 
