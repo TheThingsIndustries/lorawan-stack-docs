@@ -1,5 +1,5 @@
 {{ $package := or (.Get "package") "ttn.lorawan.v3" }}{{ $enum := .Get "enum" }}
-{{ with index .Site.Data "api" $package "enums" $enum -}}
+{{ with index hugo.Data "api" $package "enums" $enum -}}
 {{ $.Page.Scratch.Add "rendered" (slice .name) }}
 <h3 id="enum:{{ .name }}">Enum <code>{{ .name }}</code></h3>
 {{- with .comment }}
