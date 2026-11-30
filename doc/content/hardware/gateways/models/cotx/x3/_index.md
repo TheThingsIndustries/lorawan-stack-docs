@@ -35,7 +35,7 @@ Plug the power adapter to a 110~220V AC power source (socket) and connect the mi
 
 After powering up the gateway, the LED indication should light up and turn green when the gateway is ready for further configuration. Click the **BT** button and the Ethernet interface's IP address and device status will show up on the screen. The gateway should now be able to connect to {{% tts %}}.
 
-{{< figure src="X3_5.png" alt="COTX X3 IP settings" class="plain" >}}
+{{< figure src="X3_5.jpg" alt="COTX X3 IP settings" class="plain" >}}
 
 ## Connecting COTX X3 to {{% tts %}}
 
