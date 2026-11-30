@@ -15,7 +15,7 @@ Tips:
 - Avoid using non-trivial logic or polyfills. 
 
 {{< note >}}
-Payload formatters use ECMAScript 5.1 (2009), which has some distinct differences compared to newer, commonly used ECMAScript revisions. See [here](https://www.javatpoint.com/es5-vs-es6) for a quick comparison.
+Payload formatters use ECMAScript 5.1 (2009), which has some distinct differences compared to newer, commonly used ECMAScript revisions. See [here](https://www.tpointtech.com/es5-vs-es6) for a quick comparison.
 
 For security, the runtime does not support modules (`require` syntax) or any network or file system access.
 {{</ note >}}

@@ -47,7 +47,7 @@ Click on the **Go to project** button and then the **Refresh** button to verify 
 
 ### Configure the decoder and verify the data
 
-If you want to process incoming data, you need to configure decoder functions. You can create [custom decoder function](https://docs.qubitro.com/platform/functions/decoder/custom) or choose from available [device templates](https://docs.qubitro.com/platform/functions/decoder/template) on Qubitro Portal.
+If you want to process incoming data, you need to configure decoder functions. You can create [custom decoder function](https://docs.qubitro.com/platform/functions/decoder-function/lorawan-custom-decoder) or choose from available [device templates](https://docs.qubitro.com/platform/functions/decoder-function/lorawan-device-template-decoder) on Qubitro Portal.
 
 > **Note:** If the decoder is enabled on {{% tts %}}, Qubitro will automatically store incoming JSON data.
 

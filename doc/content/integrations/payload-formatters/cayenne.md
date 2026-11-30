@@ -2,13 +2,13 @@
 title: "CayenneLPP"
 ---
 
-The [Cayenne Low Power Payload (LPP)](https://developers.mydevices.com/cayenne/docs/lora/#lora-cayenne-low-power-payload) provides a convenient and easy way to send data over LPWAN networks such as LoRaWAN. The Cayenne LPP is compliant with the payload size restriction, which can be lowered down to 11 bytes, and allows the end device to send multiple sensor data at one time.
+The [Cayenne Low Power Payload (LPP)](https://developers.mydevices.com/docs/lorawan/cayenne-lpp) provides a convenient and easy way to send data over LPWAN networks such as LoRaWAN. The Cayenne LPP is compliant with the payload size restriction, which can be lowered down to 11 bytes, and allows the end device to send multiple sensor data at one time.
 
 <!--more-->
 
 ## Configure Your Device
 
-In order to use the CayenneLPP Payload Formatter, your device must send Cayenne compatible binary payloads. For Arduino compatible boards, documentation about altering your Arduino Sketch to encode data with CayenneLPP can be found at The Things Network [Cayenne Documentation](https://www.thethingsnetwork.org/docs/devices/arduino/api/cayennelpp.html). General information about the CayenneLPP Payload is available in the [CayenneLPP Github Repository](https://github.com/myDevicesIoT/CayenneLPP).
+In order to use the CayenneLPP Payload Formatter, your device must send Cayenne compatible binary payloads. For Arduino compatible boards, documentation about altering your Arduino Sketch to encode data with CayenneLPP can be found at The Things Network [Cayenne Documentation](https://www.thethingsnetwork.org/docs/devices/arduino/api/cayennelpp/). General information about the CayenneLPP Payload is available in the [CayenneLPP Github Repository](https://github.com/myDevicesIoT/CayenneLPP).
 
 ## Decoded Payload
 
@@ -38,7 +38,7 @@ will produce the following `uplink_message`:
 
 ## Translating Sensor Types to `decoded_payload` Fields
 
-A description of the Cayenne LPP sensor types is available in the Cayenne documentation [here](https://developers.mydevices.com/cayenne/docs/lora/#lora-cayenne-low-power-payload-reference-implementation-cayenne-lpp-cc-constants-definitions). 
+A description of the Cayenne LPP sensor types is available in the Cayenne documentation [here](https://developers.mydevices.com/docs/lorawan/cayenne-lpp#cayenne-lpp-cc-constants-definitions). 
 
 {{% tts %}} uses the sensor names to create the `decoded_payload` fields, so a Cayenne payload with one `LPP_TEMPERATURE` and one `LPP_BAROMETRIC_PRESSURE` sensor reading will produce the following decoded payload:
 
