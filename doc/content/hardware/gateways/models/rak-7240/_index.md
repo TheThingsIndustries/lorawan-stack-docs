@@ -63,7 +63,7 @@ In the Web Management Platform, navigate to **Network &#8594; Wi-Fi** and enable
 
 Click the **Scan** button to scan for available WiFi networks. Choose your router's WiFi network, enter the **Encryption** method it is using and the **Key**.
 
-{{< figure src="wireless-client.png" alt="Wireless Client enabled" class="plain" >}}
+{{< figure src="wireless-client.jpg" alt="Wireless Client enabled" class="plain" >}}
 
 After successfully connecting, your gateway's WiFi interface will be assigned with an IP address by the DHCP server running on your WiFi router.
 

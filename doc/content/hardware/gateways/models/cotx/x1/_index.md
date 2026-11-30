@@ -6,7 +6,7 @@ description: "COTX X1 is a standard LoRaWAN® indoor gateway. It is easy to inst
 ip_rating:
 backhaul: [Ethernet, Wi-Fi, Cellular (optional)]
 aliases: [/gateways/cotx/x1, /gateways/models/cotx/x1]
-image: [X1_1.png]
+image: [X1_1.jpg]
 ---
 
 COTX X1 is a standard LoRaWAN® indoor gateway. It is easy to install and deploy, highly compatible and has a user-friendly interface. COTX offers rich software tools, powerful back office management and technical support.
@@ -19,13 +19,13 @@ COTX X1 is a standard LoRaWAN® indoor gateway. It is easy to install and deploy
 
 First insert the male SMA connector of the antenna feeder into the **LoRa Antenna Port** on the device and tighten it.
 
-{{< figure src="X1_1.png" alt="COTX antenna ports" class="plain" >}}
+{{< figure src="X1_1.jpg" alt="COTX antenna ports" class="plain" >}}
 
 Place your gateway to a suitable location (e.g. near a window) to provide the best coverage for devices.
 
 If you are using a wired Ethernet connection, connect an Ethernet cable between a router or switch and the **Ethernet Port** on the gateway, so the gateway can connect to the Internet.
 
-{{< figure src="X1_2.png" alt="COTX internet ports" class="plain" >}}
+{{< figure src="X1_2.jpg" alt="COTX internet ports" class="plain" >}}
 
 Finally, insert the power adapter into the 110~220VAC mains socket and connect the power supply into the **PWR INPUT** on the gateway.
 
@@ -37,4 +37,4 @@ Register the COTX gateway by following instructions for [Adding Gateways]({{< re
 
 For **Gateway ID** and **Gateway EUI**, enter the 8 byte **ID** available on the label at the bottom of the gateway.
 
-{{< figure src="X1_3.png" alt="COTX X3 TTS config" class="plain" >}}
+{{< figure src="X1_3.jpg" alt="COTX X3 TTS config" class="plain" >}}

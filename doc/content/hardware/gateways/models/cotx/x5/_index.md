@@ -17,7 +17,7 @@ COTX X5 gateway has similar characteristics to previously described [X1]({{< ref
 
 First, carefully connect the LoRa antenna to the **Lora** port of the gateway the Wi-Fi antenna to the **WiFi/BLE** port and the LTE antenna to the **LTE** port.
 
-{{< figure src="X5_2.png" alt="COTX X5 antenna connections" class="plain" >}}
+{{< figure src="X5_2.jpg" alt="COTX X5 antenna connections" class="plain" >}}
 
 Next find a suitable location for your gateway to be positioned. Make sure it provides the best coverage.
 
