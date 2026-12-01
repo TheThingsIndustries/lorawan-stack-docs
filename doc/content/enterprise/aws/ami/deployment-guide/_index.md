@@ -1,5 +1,6 @@
 ---
-title: "Deployment Guide"
+title: "AWS Marketplace AMI Deployment Guide"
+linkTitle: "Deployment Guide"
 description: ""
 weight: 1
 aliases:

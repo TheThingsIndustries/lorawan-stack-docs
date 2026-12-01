@@ -1,5 +1,6 @@
 ---
-title: "Monitoring"
+title: "AWS ECS Monitoring"
+linkTitle: "Monitoring"
 description: ""
 weight: 5
 aliases:

@@ -13,7 +13,7 @@
 <li><a href="{{ $currentPage.FirstSection.Permalink }}" class="{{ if eq $currentPage $currentPage.FirstSection }}is-active{{ end }}"{{ if eq $renderedPage $currentPage.FirstSection }} aria-current="page"{{ end }}>Overview</a></li>
 {{- range $currentPage.FirstSection.Pages.ByWeight }}
 <li>
-    <a href="{{ .Permalink }}" class="{{ if eq $currentPage . }}is-active{{ end }}"{{ if eq $renderedPage . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+    <a href="{{ .Permalink }}" class="{{ if eq $currentPage . }}is-active{{ end }}"{{ if eq $renderedPage . }} aria-current="page"{{ end }}>{{ .LinkTitle }}</a>
     {{- if or (.IsAncestor $currentPage) (eq . $currentPage) }}
     {{ template "expandifancestor" (dict "section" . "goal" $currentPage "rendered" $renderedPage) }}
     {{ end }}
@@ -28,7 +28,7 @@
 <ul class="menu-list">
 {{ range . }}
   <li>
-    <a href="{{ .Permalink }}" class="{{ if eq $goal . }}is-active{{ end }}"{{ if eq $rendered . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+    <a href="{{ .Permalink }}" class="{{ if eq $goal . }}is-active{{ end }}"{{ if eq $rendered . }} aria-current="page"{{ end }}>{{ .LinkTitle }}</a>
     {{ if or (.IsAncestor $goal) (eq . $goal) }}
     {{ template "expandifancestor" (dict "section" . "goal" $goal "rendered" $rendered) }}
     {{ end }}

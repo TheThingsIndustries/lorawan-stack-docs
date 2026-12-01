@@ -1,5 +1,6 @@
 ---
-title: "Prerequisites"
+title: "AWS ECS Prerequisites"
+linkTitle: "Prerequisites"
 description: ""
 weight: 2
 aliases:

@@ -1,5 +1,6 @@
 ---
-title: "Architecture"
+title: "Azure IoT Hub Integration Architecture"
+linkTitle: "Architecture"
 description: ""
 weight: 10
 ---

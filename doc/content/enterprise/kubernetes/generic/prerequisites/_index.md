@@ -1,5 +1,6 @@
 ---
-title: "Prerequisites"
+title: "Kubernetes Prerequisites"
+linkTitle: "Prerequisites"
 description: ""
 weight: 1
 aliases:
