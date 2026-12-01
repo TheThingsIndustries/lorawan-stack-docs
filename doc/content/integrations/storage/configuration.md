@@ -1,5 +1,6 @@
 ---
-title: Configuration
+title: "Storage Integration Configuration"
+linkTitle: "Configuration"
 description: ""
 weight: 10
 distributions: Enterprise

@@ -1,5 +1,6 @@
 ---
-title: "Deployment"
+title: "Azure AKS Deployment"
+linkTitle: "Deployment"
 description: ""
 weight: 3
 aliases: [/the-things-stack/host/kubernetes/azure/deployment]

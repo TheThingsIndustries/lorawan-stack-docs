@@ -1,5 +1,6 @@
 ---
-title: "Prerequisites"
+title: "Azure AKS Prerequisites"
+linkTitle: "Prerequisites"
 description: ""
 weight: 1
 aliases:

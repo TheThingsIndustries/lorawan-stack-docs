@@ -1,5 +1,6 @@
 ---
-title: "Uninstall"
+title: "Uninstall the Azure IoT Hub Integration"
+linkTitle: "Uninstall"
 description: ""
 weight: 70
 ---

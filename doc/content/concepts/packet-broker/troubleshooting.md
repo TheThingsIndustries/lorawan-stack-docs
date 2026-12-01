@@ -1,5 +1,6 @@
 ---
-title: Troubleshooting
+title: "Packet Broker Troubleshooting"
+linkTitle: "Troubleshooting"
 description: ""
 aliases:
   [

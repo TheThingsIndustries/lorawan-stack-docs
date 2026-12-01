@@ -1,5 +1,6 @@
 ---
-title: "Best Practices"
+title: "End Device Best Practices"
+linkTitle: "Best Practices"
 description: ""
 weight: -1
 aliases: [/devices/best-practices, /devices/concepts/best-practices]
