@@ -1,5 +1,6 @@
 ---
-title: "Best Practices"
+title: "AWS Marketplace AMI Best Practices"
+linkTitle: "Best Practices"
 description: ""
 weight: 4
 aliases:

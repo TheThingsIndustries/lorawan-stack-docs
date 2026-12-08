@@ -1,5 +1,6 @@
 ---
-title: "Architecture"
+title: "AWS ECS Architecture"
+linkTitle: "Architecture"
 description: ""
 weight: 1
 aliases:

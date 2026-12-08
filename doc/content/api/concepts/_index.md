@@ -1,5 +1,6 @@
 ---
-title: "Concepts"
+title: "API Concepts"
+linkTitle: "Concepts"
 description: ""
 weight: 2
 ---

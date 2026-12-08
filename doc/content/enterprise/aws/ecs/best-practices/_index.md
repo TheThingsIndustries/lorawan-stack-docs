@@ -1,5 +1,6 @@
 ---
-title: "Best Practices"
+title: "AWS ECS Best Practices"
+linkTitle: "Best Practices"
 description: ""
 weight: 8
 aliases:

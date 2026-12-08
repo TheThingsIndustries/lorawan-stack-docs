@@ -1,5 +1,6 @@
 ---
-title: "Troubleshooting"
+title: "Starter Kit Troubleshooting"
+linkTitle: "Troubleshooting"
 description: ""
 ---
 

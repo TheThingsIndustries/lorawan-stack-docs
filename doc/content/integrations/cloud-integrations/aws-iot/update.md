@@ -1,5 +1,6 @@
 ---
-title: "Update"
+title: "Update the AWS IoT Integration"
+linkTitle: "Update"
 description: ""
 weight: 60
 aliases:

@@ -1,5 +1,6 @@
 ---
-title: "Console"
+title: "Console Component"
+linkTitle: "Console"
 description: ""
 aliases: [/components/console, /reference/components/console]
 ---
