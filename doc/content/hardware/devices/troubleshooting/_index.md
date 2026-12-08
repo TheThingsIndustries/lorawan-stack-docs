@@ -108,7 +108,7 @@ It is possible that your device is sending Join Requests on non-default frequenc
 
 ## I see the "The LoRaWAN version `<mac-version>` does not support the `<frequency-plan-id>` frequency plan. Please choose a different MAC version or frequency plan" error while registering a device in {{% tts %}}.
 
-{{% tts %}} returns this error when the frequency plan that you are using is not supported by the LoRaWAN MAC and PHY versions you specified. We suggest you to check your device's datasheet or user manual, or to contact your device manufacturer to find out correct MAC and PHY versions. You can also find your Regional Parameters document on the [LoRa Alliance site](https://lora-alliance.org/search-site/) and find out which frequency plans are supported by it.
+{{% tts %}} returns this error when the frequency plan that you are using is not supported by the LoRaWAN MAC and PHY versions you specified. We suggest you to check your device's datasheet or user manual, or to contact your device manufacturer to find out correct MAC and PHY versions. You can also find your Regional Parameters document on the [LoRa Alliance site](https://resources.lora-alliance.org/technical-specifications) and find out which frequency plans are supported by it.
 
 ## No downlinks are reaching my device. What do I do?
 

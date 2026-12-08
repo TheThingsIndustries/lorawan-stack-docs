@@ -31,7 +31,7 @@ When the device has been succesfully created, you will be presented with a confi
 
 {{< figure src="confirmation-window.png" alt="Device successfully created" >}}
 
-Now, **Don't forget the [authorization](https://docs.tago.io/en/articles/218)!** Click the **Generate authorization** button. 
+Now, **Don't forget the [authorization](https://docs.tago.io/docs/tagoio/integrations/general/authorization)!** Click the **Generate authorization** button. 
 
 {{< figure src="auth-pop-out.png" alt="Generate Authorization pop-out window" >}}
 

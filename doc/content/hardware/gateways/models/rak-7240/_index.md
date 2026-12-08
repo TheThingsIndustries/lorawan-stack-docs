@@ -1,7 +1,7 @@
 ---
 title: "RAK7240 WisGate Edge Prime"
 vendor: [RAKwireless]
-vendor_page: "https://www.rakwireless.com/en-us/products/lpwan-gateways-and-concentrators/rak7240"
+vendor_page: "https://docs.rakwireless.com/product-categories/wisgate/rak7240/overview/"
 description: "The RAK7240 (WisGate Edge Prime) is a macro outdoor LoRaWAN® gateway, ideal for large scale deployments. It is highly reliable, customizable, and offers a WiFi, LTE and Ethernet backhaul."
 ip_rating: "IP65"
 backhaul: [Ethernet, Wi-Fi, Cellular]
@@ -9,7 +9,7 @@ aliases: [/gateways/rak-7240, /gateways/models/rak-7240]
 image: [rak7240.jpg]
 ---
 
-The [RAK7240 (WisGate Edge Prime)](https://docs.rakwireless.com/Product-Categories/WisGate/RAK7240/Overview/) is a macro outdoor LoRaWAN® gateway, ideal for large scale deployments. It is highly reliable, customizable, and offers a WiFi, LTE and Ethernet backhaul.
+The [RAK7240 (WisGate Edge Prime)](https://docs.rakwireless.com/product-categories/wisgate/rak7240/overview/) is a macro outdoor LoRaWAN® gateway, ideal for large scale deployments. It is highly reliable, customizable, and offers a WiFi, LTE and Ethernet backhaul.
 
 This guide will help you set up the RAK7240 gateway to communicate over {{%tts%}}. Configuring and connecting **RAK7249**, **RAK7268** and **RAK7258** gateways to {{% tts %}} should be identical as for the **RAK7240**.
 
@@ -17,7 +17,7 @@ This guide will help you set up the RAK7240 gateway to communicate over {{%tts%}
 
 <!--more-->
 
-Read more about technical specifications in [RAK7240 WisGate Edge Prime Datasheet document](https://docs.rakwireless.com/Product-Categories/WisGate/RAK7240/Datasheet/).
+Read more about technical specifications in [RAK7240 WisGate Edge Prime Datasheet document](https://docs.rakwireless.com/product-categories/wisgate/rak7240/datasheet/).
 
 ## Prerequisites
 
@@ -27,7 +27,7 @@ Read more about technical specifications in [RAK7240 WisGate Edge Prime Datashee
 
 ## Setting Up the Gateway
 
-Detailed instructions on how to mount and protect your gateway, power it on, access it and connect it to the Internet are available in the [Quick Start Guide provided by RAK](https://docs.rakwireless.com/Product-Categories/WisGate/RAK7240/Quickstart/).
+Detailed instructions on how to mount and protect your gateway, power it on, access it and connect it to the Internet are available in the [Quick Start Guide provided by RAK](https://docs.rakwireless.com/product-categories/wisgate/rak7240/quickstart/).
 
 We have included a few short steps to help you get started. For setting up the gateway we will be using the [Web Management Platform](https://docs.rakwireless.com/Knowledge-Hub/Learn/WEB-Management-Platform/).
 

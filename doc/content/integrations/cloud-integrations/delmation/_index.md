@@ -140,4 +140,4 @@ Congrats, you have configured the integration and now you can easily monitor you
 
 {{< figure src="docksters_smart_buildings.png" alt="Data monitoring" >}}
 
-If you want to explore further functionalities, check out the [Delmation Products | Docksters IoT docs page](https://documentation.docksters.io/reports).
+If you want to explore further functionalities, see the [Collactr website](https://collactr.com/) (Docksters is now Collactr).

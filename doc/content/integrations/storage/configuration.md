@@ -23,7 +23,7 @@ You can configure PostgreSQL, or any other PostgreSQL-compatible database (e.g. 
 
 The Storage Integration has special configuration options for TimescaleDB, that are set as flags when the database is initialized:
 
-- `--timescaledb.chunk-time-interval` - this configures the [chunk time interval](https://docs.timescale.com/timescaledb/latest/how-to-guides/hypertables/best-practices/#time-intervals). It accepts values in hours, and is set to `168` hours by default.
+- `--timescaledb.chunk-time-interval` - this configures the [chunk time interval](https://www.tigerdata.com/docs/learn/hypertables/sizing-hypertable-chunks). It accepts values in hours, and is set to `168` hours by default.
 
 - `--timescaledb.retention-days` - this sets the number of days for the retention policy. It accepts values in days, and is set to `30` days by default.
 
