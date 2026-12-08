@@ -678,6 +678,32 @@ Alternatively, enter the <strong>Gateway EUI</strong> and <strong>Owner Token</s
 <h4 id="i-get-an-error-gateway-subscription-not-attached-and-active-while-claiming-the-things-industries-gateway-pro">I get an error &ldquo;gateway subscription not attached and active&rdquo; while claiming The Things Industries Gateway Pro</h4>
 <p>The error occurs if the gateway does not have active subscription. For more information refer <a href="https://www.thethingsindustries.com/docs/hardware/gateways/models/thethingsindoorgatewaypro/#subscription">subscription</a>.</p>
 <p>If the issue persists, please contact <a href="mailto:support@thethingsindustries.com">support@thethingsindustries.com</a>.</p>
+<h4 id="i-get-an-error-gateway-already-claimed-by-the-same-owner-while-claiming-the-things-indoor-gateway-pro">I get an error &ldquo;gateway already claimed by the same owner&rdquo; while claiming The Things Indoor Gateway Pro</h4>
+<p>This error means that the gateway is still claimed by this The Things Stack deployment in The Things Gateway Controller, but it is no longer registered in The Things Stack. This can happen when the gateway was deleted without being unclaimed, for example with the CLI or the API, or when an earlier claim attempt failed partway through.</p>
+<p>To fix this, register the gateway in The Things Stack without claiming it, unclaim it, and then claim it again:</p>
+<ol>
+<li>
+<p>Register the gateway with the <a href="/docs/concepts/features/cli/">CLI</a>:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">ttn-lw-cli gateways create &lt;gateway-id&gt; <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  --gateway-eui &lt;gateway-eui&gt; <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  --frequency-plan-id EU_863_870_TTN <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  --user-id &lt;user-id&gt;
+</span></span></code></pre></div><p>To make an organization the owner, use <code>--organization-id</code> instead of <code>--user-id</code>. If the previous Gateway ID still belongs to a deleted gateway, choose a new Gateway ID.</p>
+<div class="notification is-info">
+  <p class="title is-family-sans-serif"><svg class="callout-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" /><path d="M12 9h.01" /><path d="M11 12h1v4h1" /></svg>Note:</p>
+  Do not register the gateway in the Console. The Console recognizes that the gateway can be claimed and tries to claim it, which fails with the same error.
+</div>
+
+</li>
+<li>
+<p>In the The Things Stack Console, go to the gateway you just registered. Open the menu at the top right of the gateway overview and click <strong>Unclaim and delete gateway</strong>. If the menu only shows <strong>Delete gateway</strong>, stop and contact <a href="mailto:support@thethingsindustries.com">support@thethingsindustries.com</a>.</p>
+</li>
+<li>
+<p>Claim the gateway again as described in <a href="#claim-in-the-things-stack">Claim in The Things Stack</a>.</p>
+</li>
+</ol>
+<p>Do these steps in the same The Things Stack deployment where the gateway was claimed before. Unclaiming is only allowed for the deployment that owns the claim.</p>
+<p>If the issue persists, please contact <a href="mailto:support@thethingsindustries.com">support@thethingsindustries.com</a>.</p>
 <h2 id="firmware-changelog">Firmware Changelog</h2>
 <h3 id="132">1.3.2</h3>
 <ul>
