@@ -1,5 +1,5 @@
 {{ $package := or (.Get "package") "ttn.lorawan.v3" }}{{ $service := .Get "service" }}{{ $method := .Get "method" }}
-{{ with index .Site.Data "api" $package "services" $service "methods" $method -}}
+{{ with index hugo.Data "api" $package "services" $service "methods" $method -}}
 {{ $ctx := . }}
 {{ $ctx.Scratch.Add "references" .name }}
 <table class="api">
