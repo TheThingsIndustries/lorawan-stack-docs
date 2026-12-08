@@ -438,7 +438,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <h1 class="title is-size-2">The Things Indoor Gateway Pro</h1>
         <div class="page-actions" data-pagefind-ignore>
   <div class="page-actions__meta">
-    <span class="page-actions__updated">Updated <time datetime="2026-11-13">13 November 2026</time></span>
+    <span class="page-actions__updated">Updated <time datetime="2026-12-08">8 December 2026</time></span>
     <a class="page-actions__edit" href="https://github.com/TheThingsIndustries/lorawan-stack-docs/blob/master/doc/content/hardware/gateways/models/thethingsindoorgatewaypro/_index.md" target="_blank" rel="noopener" data-page-action="edit">Edit on GitHub</a>
   </div><details class="page-actions__menu">
     <summary class="page-actions__toggle" data-page-action="open-menu">
@@ -520,7 +520,27 @@ The Things Indoor Gateway Pro only works with The Things Stack.</p>
 <p>You can manage your gateway license from the <a href="/docs/hardware/gateways/models/thethingsindoorgatewaypro/gatewayadmin/">Gateway Admin</a></p>
 <h2 id="claim-in-the-things-stack">Claim in The Things Stack</h2>
 <p>The Things Indoor Gateway Pro can be claimed in The Things Stack deployments that are connected to The Things Gateway Controller. The Things Stack Cloud and Sandbox are supported out-of-the-box.</p>
-<ol>
+<p>Claiming registers the gateway in The Things Stack too, so you do not need to register it beforehand.</p>
+<div class="tabs is-boxed">
+  <ul>
+    
+    <li data-tab="console">
+      <a>
+        <span>Console</span>
+      </a>
+    </li>
+    
+    <li data-tab="cli">
+      <a>
+        <span>CLI</span>
+      </a>
+    </li>
+    
+  </ul>
+</div>
+<div class="tab-content content">
+  <section data-content="console">
+  <ol>
 <li>In the The Things Stack Console, go to <strong>Gateways</strong>.</li>
 <li>Click <strong>Register Gateway</strong>.</li>
 <li>Click <strong>Scan gateway QR code</strong> and scan the QR code on the bottom of the gateway.
@@ -540,6 +560,30 @@ Alternatively, enter the <strong>Gateway EUI</strong> and <strong>Owner Token</s
     alt="Claim successful" width="2400" height="1500" loading="lazy" decoding="async"
   >
 </figure>
+</section>
+<section data-content="cli">
+  <p>Make sure the <a href="/docs/concepts/features/cli/">CLI</a> is configured for, and logged in to, the The Things Stack deployment where you want to claim the gateway. For example, for the <code>tenant1</code> tenant on the The Things Stack Cloud <code>eu1</code> cluster:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">ttn-lw-cli use tenant1.eu1.cloud.thethings.industries
+</span></span><span class="line"><span class="cl">ttn-lw-cli login
+</span></span></code></pre></div><p>The following example claims a gateway with EUI <code>EC656EFFFE000000</code> and gives it the Gateway ID <code>my-ttigpro</code>. The gateway is owned by the user <code>user1</code> and connects to the <code>tenant1</code> tenant on the <code>eu1</code> cluster. Adapt the example to your situation:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">ttn-lw-cli gateways claim EC656EFFFE000000 <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  --authentication-code &lt;owner-token&gt; <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  --target-gateway-id my-ttigpro <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  --target-frequency-plan-id EU_863_870_TTN <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  --target-gateway-server-address tenant1.eu1.cloud.thethings.industries <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  --user-id user1
+</span></span></code></pre></div><ul>
+<li><code>--authentication-code</code>: the <strong>Owner Token</strong>, entered exactly as shown. If your gateway is part of a <strong>Gateway Fleet</strong>, use the <strong>Owner Token</strong> from your <strong>fleet details</strong> in the <strong>Subscription Dashboard</strong>. If it is not, use the <strong>Owner Token</strong> printed on the label under the mounting plate. Claiming with the QR code is not supported in the CLI.</li>
+<li><code>--target-gateway-id</code>: a new Gateway ID. Do not use the ID of a gateway that already exists.</li>
+<li><code>--target-frequency-plan-id</code>: the frequency plan to use. You can list the available frequency plans with <code>ttn-lw-cli gateways list-frequency-plans</code>.</li>
+<li><code>--target-gateway-server-address</code>: the address of the The Things Stack deployment the gateway should connect to, without a scheme or port. For The Things Stack Cloud, this is <code>&lt;tenant-id&gt;.&lt;cluster&gt;.cloud.thethings.industries</code>.</li>
+<li><code>--user-id</code>: the user who will own the gateway. To make an organization the owner, use <code>--organization-id</code> instead.</li>
+</ul>
+<p>If claiming succeeds, the CLI prints the identifiers of the new gateway. The gateway then connects automatically and your one-year License is activated.</p>
+</section>
+
+</div>
+
 <div class="notification is-warning">
   <p class="title is-family-sans-serif"><svg class="callout-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4" /><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z" /><path d="M12 16h.01" /></svg>Warning:</p>
   When powering on your gateway for the first time without Ethernet, it may take several minutes to activate the SIM card and attach to a mobile network.
