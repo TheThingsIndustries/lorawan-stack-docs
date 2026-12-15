@@ -1,7 +1,7 @@
 ---
 title: "The Things Indoor Gateway"
 vendor: "The Things Industries"
-vendor_page: "https://www.thethingsshop.com/products/the-things-indoor-gateway"
+vendor_page: "https://partners.thethingsindustries.com/gateways/the-things-indoor-gateway/"
 description: "The Things Indoor Gateway is an 8 Channel LoRaWAN® gateway."
 ip_rating:
 backhaul: [Wi-Fi]

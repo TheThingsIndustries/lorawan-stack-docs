@@ -4,7 +4,7 @@ description: ""
 weight:
 ---
 
-This section shows how to build an end-to-end solution to control the [Kuando Busylight](https://busylight.com/busylight-iot/) with the [Generic Node Sensor Edition](https://www.thethingsshop.com/products/generic-node-sensor-edition) (GNSE).
+This section shows how to build an end-to-end solution to control the [Kuando Busylight](https://busylight.com/busylight-iot/) with the [Generic Node Sensor Edition](https://partners.thethingsindustries.com/devices/the-things-industries-generic-node--sensor-edition/) (GNSE).
 
 ## Registering {{% ttig %}}
 

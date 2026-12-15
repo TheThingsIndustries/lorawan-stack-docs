@@ -152,7 +152,7 @@ mosquitto_pub \
 
 ## Tabs Hubs
 
-The Tabs Hubs APIs are tailored to connect legacy [Tabs Hub gateways](https://pixel-networks.com/shop/tabs-hub-tbhb100-356) that are not compatible with the official LoRa Basics Station spec. The APIs here are undocumented and is not intended for other use.
+The Tabs Hubs APIs are tailored to connect legacy Tabs Hub gateways that are not compatible with the official LoRa Basics Station spec. The APIs here are undocumented and is not intended for other use.
 
 ## Legacy UDP
 

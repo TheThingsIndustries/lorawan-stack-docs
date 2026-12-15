@@ -5,7 +5,7 @@ weight:
 aliases: [/integrations/mqtt/mqtt-clients/mqttbox, /integrations/mqtt-clients/mqttbox/]
 ---
 
-[MQTTBox](http://workswithweb.com/mqttbox.html) is a cross platform application that makes it simple to create MQTT clients, virtual device networks, and load test MQTT devices and brokers.
+[MQTTBox](https://github.com/workswithweb/MQTTBox) is a cross platform application that makes it simple to create MQTT clients, virtual device networks, and load test MQTT devices and brokers.
 
 <!--more-->
 
@@ -15,7 +15,7 @@ The examples in this guide are suitable for {{% tts %}} Open Source deployment. 
 
 ## Prerequisites
 
-1. [MQTTBox app](http://workswithweb.com/html/mqttbox/downloads.html) installed on your system.
+1. [MQTTBox app](https://github.com/workswithweb/MQTTBox) installed on your system.
 
 ## Configuring MQTTBox
 

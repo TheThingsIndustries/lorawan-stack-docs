@@ -10,7 +10,7 @@ weight:
 
 ## Prerequisites
 
-1. A [user account on AnyViz Portal](https://www.portal.anyviz.io/).
+1. A [user account on AnyViz Portal](https://portal.anyviz.io/).
 
 ## Setup AnyViz
 

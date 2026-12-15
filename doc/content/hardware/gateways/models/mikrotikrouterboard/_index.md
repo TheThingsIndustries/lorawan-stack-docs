@@ -1,7 +1,7 @@
 ---
 title: "MikroTik Routerboard wAP LoRa8 kit"
 vendor: "MikroTik"
-vendor_page: "https://mikrotik.com/product/wap_lr8_kit"
+vendor_page: "https://help.mikrotik.com/docs/spaces/QG/pages/15303333/Quick+Guide+G17-a+-+wAP+LR8+kit"
 description: "MikroTik Routerboard wAP LoRa8 kit is a LoRaWAN® gateway that contains a pre-installed UDP packet forwarder and an outdoor weatherproof wireless access point with 2.4 GHz WLAN interface and Ethernet port that could be used as a backend."
 ip_rating: "IP54"
 backhaul: [Ethernet, Wi-Fi, Cellular]
@@ -17,7 +17,7 @@ This guide shows how to connect this gateway to {{% tts %}}.
 
 <!--more-->
 
-Its technical specifications can be found in [the MikroTik official documentation](https://mikrotik.com/product/wap_lr8_kit).
+Its technical specifications can be found in [the MikroTik official documentation](https://help.mikrotik.com/docs/spaces/QG/pages/15303333/Quick+Guide+G17-a+-+wAP+LR8+kit).
 
 {{< warning >}} Currently, this gateway does not support changing frequency channels. {{</ warning >}}
 

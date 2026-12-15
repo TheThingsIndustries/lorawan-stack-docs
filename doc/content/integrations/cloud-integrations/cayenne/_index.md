@@ -7,7 +7,7 @@ description: ""
 
 <!--more-->
 
-Check the [official Cayenne documentation page](https://developers.mydevices.com/cayenne/docs/intro/) for more info.
+See the [myDevices documentation of the Cayenne LPP format](https://developers.mydevices.com/docs/lorawan/cayenne-lpp) for more info.
 
 ## Prerequisites
 

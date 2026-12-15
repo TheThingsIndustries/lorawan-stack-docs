@@ -61,7 +61,7 @@ Remember that the `<asset-name>` is the name you provided when you created a sen
 
 In this guide, we demonstrate sending `{"temperature": <value>}` records converted to CBOR format. For example, if the temperature sensor measurement results in `{"temperature": 36}`, after a conversion to CBOR the uplink message payload will be `A1 6B 74 65 6D 70 65 72 61 74 75 72 65 18 24`.
 
-You can use free online tools such as [cbor.me](http://cbor.me/) to easily convert data to CBOR.
+You can use free tools, such as the ones listed on [cbor.io](https://cbor.io/tools.html), to easily convert data to CBOR.
 
 After this data reaches AllThingsTalk Maker, the asset sensor value will automatically be updated, as shown on the image below. You can now continue monitoring this data, creating visual charts, etc. 
 

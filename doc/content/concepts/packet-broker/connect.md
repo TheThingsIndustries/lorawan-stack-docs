@@ -22,7 +22,7 @@ This section explains how to connect {{% tts %}} to Packet Broker.
 
 1. A LoRa Alliance NetID or a tenant of a host NetID
 
-- To obtain a NetID, [become a member of the LoRa Alliance](https://lora-alliance.org/become-a-member)
+- To obtain a NetID, [become a member of the LoRa Alliance](https://lora-alliance.org/membership/)
 - To obtain a DevAddr block, [contact The Things Industries sales](mailto:sales@thethingsindustries.com)
 
 2. Access to Packet Broker with an API key

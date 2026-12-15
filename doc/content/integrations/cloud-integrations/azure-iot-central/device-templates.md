@@ -22,7 +22,7 @@ As part of this tutorial we will build a small DTDL model for [The Things Uno]({
 
 When the Azure IoT Central integration provisions an end device using the underlying Azure Device Provisioning Service, it will provide a DTDL model ID to the provisioning service in order to allow Azure IoT Central to automatically assign the DTDL model to the end device.
 
-A DTDL model ID is a [**_Digital Twin Modeling Identifier_**](https://github.com/Azure/digital-twin-model-identifier). {{% tts %}} generates this model ID using the following rules:
+A DTDL model ID is a [**_Digital Twin Modeling Identifier_**](https://azure.github.io/opendigitaltwins-dtdl/DTDL/v2/DTDL.v2.html#digital-twin-model-identifier). {{% tts %}} generates this model ID using the following rules:
 
 1. The base model ID template is `dtmi:ttnlwstack:brand:{brandID}:model:{modelID}:hwversion:{hwVersion}:fwversion:{fwVersion}:band:{bandID};{generation}`
 2. `{brandID}` is replaced by the normalized form of the end device version identifiers `brand_id` field.

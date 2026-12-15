@@ -30,7 +30,7 @@ Our `docker-compose.yml` file uses [Compose file version 3.7](https://docs.docke
 
 ## Can't access the server
 
-Ensure you have a DNS record pointing to your server's public IP address. See your domain registrar's help section for instructions, or [name.com's DNS guide](https://www.name.com/support/articles/205188538-Pointing-your-domain-to-hosting-with-A-records) for general information about pointing records to your IP address.
+Ensure you have a DNS record pointing to your server's public IP address. See your domain registrar's help section for instructions, or [name.com's DNS guide](https://www.name.com/support/articles/205188538-pointing-your-domain-to-hosting-with-a-records) for general information about pointing records to your IP address.
 
 ## Key Permission Denied
 

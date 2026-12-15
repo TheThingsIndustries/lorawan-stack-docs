@@ -1357,7 +1357,7 @@ Certain templates have different default values for machine types/memory/CPU in 
 
 ## 3.12.1
 
-## [3.12.0](https://github.com/TheThingsIndustries/lorawan-stack-aws/compare/01cd9ef...b60a758)
+## 3.12.0
 
 ### `5-4-ecs-services`
 
@@ -1393,7 +1393,7 @@ Certain templates have different default values for machine types/memory/CPU in 
 
 - Added Device Claiming Server routes/servers.
 
-## [3.11.3](https://github.com/TheThingsIndustries/lorawan-stack-aws/compare/e668d0c...01cd9ef)
+## 3.11.3
 
 ### `1-1-vpc`
 
@@ -1421,7 +1421,7 @@ Certain templates have different default values for machine types/memory/CPU in 
 
 - Added recording and alerting rules for Cluster Proxy.
 
-## [3.11.2](https://github.com/TheThingsIndustries/lorawan-stack-aws/compare/474a95c...e668d0c)
+## 3.11.2
 
 ### Certbot
 
@@ -1469,7 +1469,7 @@ Certain templates have different default values for machine types/memory/CPU in 
 
 - Changed template to support one certificate per CFN stack. Use the exported Task Definition ARN from `5-7a-certs-le` to renew a particular certificate.
 
-## [3.11.1](https://github.com/TheThingsIndustries/lorawan-stack-aws/compare/7c4683c...474a95c)
+## 3.11.1
 
 ### `3-1-security-group-rules`
 
@@ -1480,7 +1480,7 @@ Certain templates have different default values for machine types/memory/CPU in 
 - Added Basic Station routes to HTTP listener.
 - Added gRPC API routes to HTTP listener.
 
-## [3.11.0](https://github.com/TheThingsIndustries/lorawan-stack-aws/compare/e69f9ef...7c4683c)
+## 3.11.0
 
 ### `2-3-db-redis`
 
@@ -1519,11 +1519,11 @@ Certain templates have different default values for machine types/memory/CPU in 
 
 - Update base image
 
-## [3.10.7](https://github.com/TheThingsIndustries/lorawan-stack-aws/compare/251f9c5...e69f9ef)
+## 3.10.7
 
 no changes
 
-## [3.10.6](https://github.com/TheThingsIndustries/lorawan-stack-aws/compare/86656ab...251f9c5)
+## 3.10.6
 
 ### `1-2-bastion`
 

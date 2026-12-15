@@ -3,13 +3,13 @@ title: "Tellsens"
 description: "Tellsens geomap/geofencing service"
 ---
 
-[Tellsens](https:/tellsens.io) is an IoT platform that facilitates map and satelite imagery with geofencing functionality. Read this section to learn how to integrate {{% tts %}} with Tellsens.
+Tellsens is an IoT platform that facilitates map and satelite imagery with geofencing functionality. Read this section to learn how to integrate {{% tts %}} with Tellsens.
 
 <!--more-->
 
 ## Prerequisites
 
-1. A user account on [Tellsens](https:/tellsens.io).
+1. A user account on Tellsens.
 
 ## Setup
 
