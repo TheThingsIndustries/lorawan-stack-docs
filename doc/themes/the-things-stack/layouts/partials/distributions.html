@@ -2,8 +2,8 @@
 {{ if ( not ( reflect.IsSlice $distributions_sliced ) ) }}
   {{ $distributions_sliced = slice $distributions_sliced }}
 {{ end }}
-{{ $distributions_all := index site.Data "distributions" }}
-{{ $test := where ( index site.Data "distributions" ) "name" "in" "$distributions" }}
+{{ $distributions_all := index hugo.Data "distributions" }}
+{{ $test := where ( index hugo.Data "distributions" ) "name" "in" "$distributions" }}
 {{ $distributions_sliced_map := dict }}
 {{ range $distributions_sliced }}
   {{ if not (isset $distributions_all .) }}

@@ -10,9 +10,7 @@ aliases:
   [
     /reference/packet-broker/configure,
     /getting-started/packet-broker/configure/registration,
-    /getting-started/packet-broker/configure/routing-policies,
     /concepts/packet-broker/configure/registration,
-    /concepts/packet-broker/configure/routing-policies,
     /getting-started/packet-broker/configure,
     /the-things-stack/packet-broker/configure,
   ]

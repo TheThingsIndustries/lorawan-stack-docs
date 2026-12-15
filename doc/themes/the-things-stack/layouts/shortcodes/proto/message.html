@@ -1,5 +1,5 @@
 {{ $package := or (.Get "package") "ttn.lorawan.v3" }}{{ $message := .Get "message" }}
-{{- with index .Site.Data "api" $package "messages" $message -}}
+{{- with index hugo.Data "api" $package "messages" $message -}}
 {{ $.Page.Scratch.Add "rendered" (slice .name) }}
 <h3 id="message:{{ .name }}">Message <code>{{ .name }}</code></h3>
 {{- with .comment }}

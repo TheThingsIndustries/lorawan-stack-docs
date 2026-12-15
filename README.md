@@ -7,10 +7,12 @@ Data for generated documentation like API and glossary is stored in `doc/data`.
 
 ## Development Environment Dependencies
 
-The Things Stack Documentation development tooling uses [Go](https://golang.org/doc/install) and [Yarn](https://yarnpkg.com/en/docs/install).
+The Things Stack Documentation development tooling uses [Go](https://golang.org/doc/install), [Yarn](https://yarnpkg.com/en/docs/install) and [Dart Sass](https://sass-lang.com/dart-sass/).
 
 - Follow [Go's installation guide](https://golang.org/doc/install) to install Go.
 - Follow [Yarn's installation guide](https://yarnpkg.com/en/docs/install) to install Yarn.
+- Install [Dart Sass](https://sass-lang.com/install/) (for example `brew install sass/sass/sass`)
+  and make sure `sass` is on your `PATH`. Hugo uses it to compile the theme's stylesheets.
 
 In order to build the documentation site with the right theme, you need to run
 `make deps` from time to time. This will install [Yarn](https://yarnpkg.com/) on Mac and Unix systems if it is not already installed.

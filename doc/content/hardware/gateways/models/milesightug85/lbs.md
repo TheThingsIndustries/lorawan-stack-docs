@@ -20,6 +20,6 @@ Follow the instructions for [Connecting LNS]({{< ref "/hardware/gateways/concept
 
 Click **Save** to continue.
 
-{{< figure src="../basic-station.png" alt="Basic Station Configuration" >}}
+{{< figure src="../basic-station.jpg" alt="Basic Station Configuration" >}}
 
 If your configuration was successful, your gateway will connect to {{% tts %}} after a couple of seconds.

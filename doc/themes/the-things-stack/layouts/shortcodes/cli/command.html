@@ -1,7 +1,7 @@
 {{- $cli := or (.Get "cli") "ttn-lw-cli" }}
 {{- $command := or (.Get 0) $cli }}
 {{- $fullCommand := strings.TrimRight " " (printf "%s %s" $cli (or (.Get 0) "")) }}
-{{ with index .Site.Data $cli $fullCommand -}}
+{{ with index hugo.Data $cli $fullCommand -}}
 <hr>
 <h2 id="command-{{ urlize $fullCommand }}">Command <code>{{ $fullCommand }}</code></h2>
 
