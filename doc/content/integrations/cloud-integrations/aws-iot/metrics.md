@@ -1,5 +1,6 @@
 ---
-title: "Metrics"
+title: "AWS IoT Integration Metrics"
+linkTitle: "Metrics"
 description: ""
 weight: 50
 aliases:

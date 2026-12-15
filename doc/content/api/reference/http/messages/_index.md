@@ -1,5 +1,6 @@
 ---
-title: "Messages"
+title: "HTTP API Messages"
+linkTitle: "Messages"
 description: "Reference of message definitions"
 weight: 3
 ---

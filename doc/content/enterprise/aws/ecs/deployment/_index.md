@@ -1,5 +1,6 @@
 ---
-title: "Deployment"
+title: "AWS ECS Deployment"
+linkTitle: "Deployment"
 description: ""
 weight: 3
 aliases:

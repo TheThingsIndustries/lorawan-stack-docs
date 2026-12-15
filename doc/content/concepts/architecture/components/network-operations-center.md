@@ -1,5 +1,6 @@
 ---
-title: "Network Operations Center"
+title: "Network Operations Center Component"
+linkTitle: "Network Operations Center"
 description: ""
 distributions: ["Enterprise", "Cloud"]
 new_in_version: "3.21.0"

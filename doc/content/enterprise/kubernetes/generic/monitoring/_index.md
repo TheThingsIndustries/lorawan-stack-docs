@@ -1,5 +1,6 @@
 ---
-title: "Monitoring"
+title: "Kubernetes Monitoring"
+linkTitle: "Monitoring"
 description: ""
 weight: 5
 aliases:

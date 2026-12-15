@@ -1,5 +1,6 @@
 ---
-title: "Troubleshooting"
+title: "Kubernetes Troubleshooting"
+linkTitle: "Troubleshooting"
 description: ""
 weight: 6
 aliases:

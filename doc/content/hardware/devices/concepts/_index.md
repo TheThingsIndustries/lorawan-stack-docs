@@ -1,5 +1,6 @@
 ---
-title: "Concepts"
+title: "Device Concepts"
+linkTitle: "Concepts"
 description: ""
 weight: 3
 aliases: [/devices/concepts/]

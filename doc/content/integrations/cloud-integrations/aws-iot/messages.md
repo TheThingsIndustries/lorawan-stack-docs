@@ -1,5 +1,6 @@
 ---
-title: "Messages"
+title: "AWS IoT Integration Messages"
+linkTitle: "Messages"
 description: ""
 weight: 40
 aliases:

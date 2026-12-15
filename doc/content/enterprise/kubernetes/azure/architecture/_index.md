@@ -1,5 +1,6 @@
 ---
-title: "Architecture"
+title: "Azure AKS Architecture"
+linkTitle: "Architecture"
 description: ""
 weight: 1
 aliases: [/the-things-stack/host/kubernetes/azure/architecture]

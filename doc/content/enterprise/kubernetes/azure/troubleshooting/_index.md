@@ -1,5 +1,6 @@
 ---
-title: "Troubleshooting"
+title: "Azure AKS Troubleshooting"
+linkTitle: "Troubleshooting"
 description: ""
 weight: 9
 aliases:

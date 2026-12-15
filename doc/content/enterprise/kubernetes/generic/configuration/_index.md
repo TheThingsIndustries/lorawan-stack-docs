@@ -1,5 +1,6 @@
 ---
-title: "Configuration"
+title: "Kubernetes Configuration"
+linkTitle: "Configuration"
 description: ""
 weight: 3
 aliases:

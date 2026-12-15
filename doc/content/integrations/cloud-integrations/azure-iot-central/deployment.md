@@ -1,5 +1,6 @@
 ---
-title: "Deployment Guide"
+title: "Azure IoT Central Integration Deployment Guide"
+linkTitle: "Deployment Guide"
 description: ""
 weight: 20
 ---

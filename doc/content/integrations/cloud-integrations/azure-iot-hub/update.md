@@ -1,5 +1,6 @@
 ---
-title: "Update"
+title: "Update the Azure IoT Hub Integration"
+linkTitle: "Update"
 description: ""
 weight: 60
 ---

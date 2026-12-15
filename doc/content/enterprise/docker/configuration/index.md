@@ -1,5 +1,6 @@
 ---
-title: "Configuration"
+title: "Docker Configuration"
+linkTitle: "Configuration"
 description: ""
 weight: 1
 aliases:

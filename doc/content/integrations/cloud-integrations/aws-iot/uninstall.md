@@ -1,5 +1,6 @@
 ---
-title: "Uninstall"
+title: "Uninstall the AWS IoT Integration"
+linkTitle: "Uninstall"
 description: ""
 weight: 70
 aliases:

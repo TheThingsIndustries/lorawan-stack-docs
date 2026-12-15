@@ -1,5 +1,6 @@
 ---
-title: "Server Addresses"
+title: "The Things Stack Cloud Server Addresses"
+linkTitle: "Server Addresses"
 description: ""
 weight: 2
 aliases:

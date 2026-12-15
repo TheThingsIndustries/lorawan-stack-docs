@@ -1,5 +1,6 @@
 ---
-title: "Configuration"
+title: "Azure AKS Configuration"
+linkTitle: "Configuration"
 description: ""
 weight: 2
 aliases:

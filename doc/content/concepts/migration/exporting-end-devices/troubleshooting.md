@@ -1,5 +1,6 @@
 ---
-title: "Troubleshooting"
+title: "Troubleshooting End Device Export"
+linkTitle: "Troubleshooting"
 description: "Troubleshooting the Migration tool"
 weight:
 aliases: [/migration/migration-tool/troubleshooting]

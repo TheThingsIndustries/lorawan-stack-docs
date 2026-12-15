@@ -1,5 +1,6 @@
 ---
-title: "Architecture"
+title: "AWS IoT Integration Architecture"
+linkTitle: "Architecture"
 description: ""
 weight: 10
 aliases:

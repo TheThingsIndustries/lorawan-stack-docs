@@ -1,5 +1,6 @@
 ---
-title: "Troubleshooting"
+title: "API Troubleshooting"
+linkTitle: "Troubleshooting"
 description: "Troubleshooting API"
 weight: 6
 ---

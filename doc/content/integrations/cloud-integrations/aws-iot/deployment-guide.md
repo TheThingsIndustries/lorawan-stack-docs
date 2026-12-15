@@ -1,5 +1,6 @@
 ---
-title: "Deployment Guide"
+title: "AWS IoT Integration Deployment Guide"
+linkTitle: "Deployment Guide"
 description: ""
 weight: 20
 aliases:
