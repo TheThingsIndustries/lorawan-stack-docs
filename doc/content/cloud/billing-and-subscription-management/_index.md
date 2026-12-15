@@ -139,7 +139,7 @@ Yes, charging will be automatically retried in the following 7 days after the fa
 
 ### I'm facing an error that says I reached a limit for adding devices/gateways. What do I do?
 
-If you've reached a limit for adding devices and/or gateways, you'll be facing the `error:pkg/identityserver:tenant_entity_limit` error. For example, if you're using {{% tts %}} Discovery plan (which allows 10 devices, 1 application and 1 gateway to be registered) and you try adding a second gateway, you'll see something like this:
+If you've reached a limit for adding devices and/or gateways, you'll be facing the `error:pkg/identityserver:tenant_entity_limit` error. For example, if you're using {{% tts %}} Discovery plan (which allows 10 devices, 1 application and 10 gateways to be registered) and you try adding more gateways, you'll see something like this:
 
 ```JSON
 {
@@ -153,7 +153,7 @@ If you've reached a limit for adding devices and/or gateways, you'll be facing t
       "message_format": "limit for {entity_type} entities in tenant reached, upgrade at {subscription_upgrade_url}",
       "attributes": {
         "entity_type": "gateway",
-        "limit": 1,
+        "limit": 10,
         "subscription_upgrade_url": ""
       },
       "correlation_id": "abfd8647852947c4889b850f7736ca7b",
