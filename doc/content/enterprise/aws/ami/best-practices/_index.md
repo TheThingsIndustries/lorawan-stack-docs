@@ -36,3 +36,9 @@ EC2 machine included in CloudFormation template can be accessed via SSH. It is s
 ## Alerting
 
 It is advised to set up an alerting system for basic values like CPU/Memory usage or number of uplinks. Currently the single-AMI template does not offer an alerting solution out of the box, but you can refer to the [AWS ECS deployment]({{< ref "/enterprise/aws/ecs/monitoring" >}}) for an example setup.
+
+## Minimum TLS Version
+
+In this deployment, {{% tts %}} terminates TLS itself. By default, it accepts and uses TLS 1.2 and TLS 1.3. The `MinimumServerTLSVersion` parameter sets the minimum TLS version for incoming connections, and the `MinimumClientTLSVersion` parameter sets the minimum TLS version for the connections that {{% tts %}} opens, such as webhooks and integrations.
+
+{{< warning >}} Many gateways only support TLS 1.2. If `MinimumServerTLSVersion` is set to `1.3`, gateways that do not support TLS 1.3 can no longer connect. Verify that the firmware of all gateways supports TLS 1.3 before changing this parameter. {{</ warning >}}

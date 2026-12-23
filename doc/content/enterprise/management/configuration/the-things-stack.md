@@ -71,6 +71,17 @@ For client-side TLS, you may configure a Root CA and optionally disable verifica
 - `tls.root-ca`: Location of TLS root CA certificate (optional)
 - `tls.insecure-skip-verify`: Skip verification of certificate chains (insecure)
 
+The minimum TLS version can be configured separately for the connections that {{% tts %}} accepts and for the connections that it opens. Both options accept `1.2` and `1.3`, and the minimum is TLS 1.2 if they are not set. TLS 1.3 is always used when both sides support it, so these options are only needed to refuse TLS 1.2.
+
+- `tls.min-server-version` {{< new-in-version "3.38.0" >}}: Minimum TLS version for incoming connections (`1.2`, `1.3`)
+- `tls.min-client-version` {{< new-in-version "3.38.0" >}}: Minimum TLS version for outgoing connections (`1.2`, `1.3`)
+
+The `tls.min-server-version` option applies to all TLS listeners of {{% tts %}}, including the listeners for gateways. If a proxy or load balancer terminates TLS in front of {{% tts %}}, the minimum TLS version for clients must be configured there instead. The `tls.min-client-version` option applies to connections such as webhooks, integrations, interoperability and Packet Broker. It does not apply to email, blob storage, database and Redis connections.
+
+{{< warning >}} Many gateways only support TLS 1.2. If `tls.min-server-version` is set to `1.3`, gateways that do not support TLS 1.3 can no longer connect, and they do not report a clear error. Verify that the firmware of all gateways supports TLS 1.3 before changing this option. The same applies to end users, applications and integrations that connect to {{% tts %}}. {{</ warning >}}
+
+{{< warning >}} In deployments with multiple clusters or regions, the other clusters connect to the Identity Server of one cluster. Requiring TLS 1.3 on the Identity Server endpoints cuts these connections if the other clusters do not support TLS 1.3 yet. Upgrade and verify all clusters that connect to the Identity Server first, and only then raise the minimum TLS version on the Identity Server cluster. {{</ warning >}}
+
 ## gRPC Options
 
 The `grpc` options configure how {{% tts %}} listens for gRPC connections. The format is `host:port`. When listening on TLS ports, it uses the global [TLS configuration]({{< ref "#tls-options" >}}).
@@ -193,6 +204,7 @@ If your Redis server uses TLS, use the following options:
 - `redis.tls.require`: Require TLS when connecting to Redis
 - `redis.tls.root-ca`: Location of TLS root CA certificate
 - `redis.tls.insecure-skip-verify`: Skip verification of certificate chains (insecure)
+- `redis.tls.min-client-version` {{< new-in-version "3.38.0" >}}: Minimum TLS version for the connection to Redis (`1.2`, `1.3`). This option is separate from `tls.min-client-version`
 
 Mutual TLS is not supported yet.
 
@@ -258,6 +270,7 @@ If your Redis server uses TLS, use the following options:
 - `events.redis.tls.require`: Require TLS when connecting to Redis
 - `events.redis.tls.root-ca`: Location of TLS root CA certificate
 - `events.redis.tls.insecure-skip-verify`: Skip verification of certificate chains (insecure)
+- `events.redis.tls.min-client-version` {{< new-in-version "3.38.0" >}}: Minimum TLS version for the connection to Redis (`1.2`, `1.3`). This option is separate from `tls.min-client-version`
 
 Mutual TLS is not supported yet.
 
