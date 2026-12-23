@@ -76,7 +76,7 @@ The minimum TLS version can be configured separately for the connections that {{
 - `tls.min-server-version` {{< new-in-version "3.38.0" >}}: Minimum TLS version for incoming connections (`1.2`, `1.3`)
 - `tls.min-client-version` {{< new-in-version "3.38.0" >}}: Minimum TLS version for outgoing connections (`1.2`, `1.3`)
 
-The `tls.min-server-version` option applies to all TLS listeners of {{% tts %}}, including the listeners for gateways. If a proxy or load balancer terminates TLS in front of {{% tts %}}, the minimum TLS version for clients must be configured there instead. The `tls.min-client-version` option applies to connections such as webhooks, integrations, interoperability, Packet Broker and email over SMTP. It does not apply to blob storage, database and Redis connections.
+The `tls.min-server-version` option applies to all TLS listeners of {{% tts %}}, including the listeners for gateways. If a proxy or load balancer terminates TLS in front of {{% tts %}}, the minimum TLS version for clients must be configured there instead. The `tls.min-client-version` option applies to connections such as webhooks, integrations, interoperability and Packet Broker. It does not apply to email, blob storage, database and Redis connections.
 
 {{< warning >}} Many gateways only support TLS 1.2. If `tls.min-server-version` is set to `1.3`, gateways that do not support TLS 1.3 can no longer connect, and they do not report a clear error. Verify that the firmware of all gateways supports TLS 1.3 before changing this option. The same applies to end users, applications and integrations that connect to {{% tts %}}. {{</ warning >}}
 
